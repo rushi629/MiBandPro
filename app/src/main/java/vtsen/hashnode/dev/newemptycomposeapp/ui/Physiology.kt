@@ -1,3 +1,4 @@
+package vtsen.hashnode.dev.newemptycomposeapp.ui
 import kotlin.math.*
 data class UserProfile(val weightKg: Float = 72f, val heightCm: Float = 175f, val age: Int = 26, val isMale: Boolean = true)
 data class MinuteSample(val timestampMillis: Long, val bpm: Int, val stepsInMinute: Int)
