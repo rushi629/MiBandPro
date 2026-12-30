@@ -1,3 +1,4 @@
+package vtsen.hashnode.dev.newemptycomposeapp.ui
 import androidx.compose.foundation.*
 import androidx.compose.foundation.gestures.*
 import androidx.compose.foundation.layout.*
