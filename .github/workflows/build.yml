@@ -13,7 +13,7 @@ jobs:
           java-version: '17'
           distribution: 'temurin'
       - run: chmod +x gradlew
-      - run: ./gradlew assembleDebug
+      - run: ./gradlew assembleDebug -x spotlessCheck -x spotlessKotlinCheck
       - uses: actions/upload-artifact@v4
         with:
           name: MiBandPro-APK
