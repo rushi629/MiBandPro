@@ -1,3 +1,4 @@
+package vtsen.hashnode.dev.newemptycomposeapp.ui
 import android.annotation.SuppressLint
 import android.bluetooth.*
 import android.content.Context
